@@ -2,6 +2,7 @@
  "name": "CraftAPI",
  "icon": "🔌",
  "about": "The Craft command layer for people and AI (library, no page)",
+ "details": "The Craft command layer: one way for people and AI to drive every Craft app, with a gateway, single login and key vault. A library, not a page.",
  "group": "Data, AI and building",
  "order": 30,
  "entry": "",
